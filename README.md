@@ -1,13 +1,12 @@
 
 <p align="center"><img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/></p>
-<h1 align="center">Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
+<h1 align="center">Kia ora <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
 
 ### 👨‍💻: &nbsp;About Me :
 
-I am a DevOps Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from New Zealand.
-
-- 🔭 I run the DevOps Engineering Team at FNZ.
-- ⚡ I run [Tūhura Tech](https://tuhuratech.org.nz) a charity that with technology education across Greater Wellington.
+- 🔭 I run the Platform Engineering Tooling Team at FNZ.
+- ⚡ I founded [Tūhura Tech](https://tuhuratech.org.nz) a charity that with technology education across Greater Wellington.
+- I Coach the UK Cyber Team for ECSC and WICC
 
 ---
 
